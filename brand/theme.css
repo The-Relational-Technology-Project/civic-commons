@@ -1,0 +1,98 @@
+/* Commons Knowy in the Relational Tech Project's look: paper on a desk, Young Serif headings,
+   Atkinson Hyperlegible for reading, square corners, solid offset shadows, nothing in all caps.
+   Tokens follow src/styles/rtp-brand.css on the RTP site. Added after the agent's own styles. */
+:root{
+  --desk:#e6e3dd;--paper-deep:#ece3d2;--tape:#fffdf7;--river:#1d5f6b;--river-wash:#d9e8e6;
+  --moss:#45652a;--seal:#b23a24;--marigold:#f0b232;--marigold-wash:#fbebc4;
+  --mono:"Atkinson Hyperlegible Mono",ui-monospace,"Courier New",monospace;
+  --print:3px 3px 0 var(--ink);--lift:4px 4px 0 var(--ink);--soft:2px 3px 0 rgba(30,28,25,.18);
+}
+body{background:var(--desk);font-size:18px;line-height:1.6}
+main{background:var(--paper);background-image:radial-gradient(circle,var(--rule) 1.25px,transparent 1.5px);background-size:24px 24px;max-width:820px;padding:40px 40px 88px;min-height:100dvh}
+body.home main{background:none;min-height:0}
+.bar,.side{background:var(--desk)}
+.side{border-color:var(--rule)}
+a{color:var(--river);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--river);outline-offset:4px}
+
+/* type */
+h1,h2,.brand .name,.side .sidelogo .name,.srchead,.side nav{font-family:var(--display);font-weight:400;letter-spacing:0}
+h1{font-size:44px;line-height:1.1;margin-bottom:16px}
+h2{font-size:30px;line-height:1.2;margin-top:48px}
+h3{font-family:var(--body);font-weight:700;font-size:21px;line-height:1.35}
+.sub{font-size:19px;color:var(--quiet);max-width:62ch}
+.stamp,.card b.k,th,label,.tag{font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.01em;text-transform:lowercase;color:var(--seal)}
+label{color:var(--quiet);font-size:15px}
+.brand .name{font-size:24px;text-transform:lowercase}
+.side .sidelogo .name{font-size:30px;line-height:1.1;text-transform:lowercase;text-decoration:none}
+.side .sidelogo{text-decoration:none;color:var(--ink)}
+.side .tagline,.hero .tagline{font-family:var(--mono);font-weight:600;font-size:14px;text-transform:lowercase;color:var(--seal)}
+
+/* the menu: serif words, a seal underline on the page you are on */
+.side nav{font-size:20px;gap:4px}
+.side nav a{border-radius:0;padding:6px 14px;background:none!important}
+.side nav a:hover{text-decoration:underline;text-decoration-color:var(--seal);text-decoration-thickness:2px;text-underline-offset:6px}
+.side nav a.on{color:var(--seal);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+button.menu,button.menux{border-radius:3px}
+.side .fine,.side .about,.promise{font-size:14px}
+
+/* one button: tape, an ink line, a printed shadow */
+button,.btn{font-family:var(--body);font-weight:700;font-size:17px;background:var(--tape);color:var(--ink);border:2px solid var(--ink);border-radius:3px;padding:12px 20px;box-shadow:var(--print);transition:transform .12s,box-shadow .12s}
+button:hover{background:var(--tape);transform:translate(-1px,-1px);box-shadow:var(--lift)}
+button:active{transform:translate(2px,2px);box-shadow:none}
+button[disabled]{box-shadow:none;transform:none}
+button.ghost{background:transparent;color:var(--quiet);border:2px solid var(--quiet);box-shadow:none}
+button.menu,button.menux,.near button{border:0;box-shadow:none;transform:none}
+
+/* paper cards: square, a thin line, a solid shadow */
+.card,.srclist li,.vitals,pre{background:var(--tape);border:1px solid #e3d8c4;border-radius:0;box-shadow:var(--soft)}
+.card{padding:24px}
+.srclist li{padding:20px 22px}
+.srclist li p{font-size:16px}
+.srclist li p.terms,.srcstate{font-size:14px}
+.quietgroup .srclist li{box-shadow:none;border:2px dashed var(--quiet);background:var(--paper-deep)}
+.note{background:var(--marigold-wash);border-left:0;border-radius:0;color:var(--ink);font-style:italic;font-size:16px;transform:rotate(-.4deg);box-shadow:var(--soft)}
+.tag{border-radius:3px;background:var(--tape);color:var(--ink)}
+table{font-size:16px}
+th,td{border-bottom:1px solid var(--rule)}
+hr{border-top:1px solid var(--rule)}
+input[type=text],input[type=email],textarea.full,select.full{border:2px solid var(--ink);border-radius:3px;background:var(--tape)}
+input:focus,textarea:focus{border-color:var(--river);box-shadow:0 0 0 3px var(--river-wash)}
+
+/* the chat: answers on index cards, your words on river wash */
+.chat{border-radius:0;border:1px solid #e3d8c4;box-shadow:var(--soft)}
+body.home .chat{box-shadow:none}
+.txt{border-radius:0!important;font-size:18px;line-height:1.55;padding:14px 18px}
+.msg.a .txt{background:var(--tape);border:1px solid #e3d8c4;border-top:4px solid var(--seal);box-shadow:var(--soft)}
+.msg.n .txt{background:var(--river);color:var(--tape);box-shadow:var(--soft)}
+.txt a{color:var(--river);font-weight:700}
+.tool{font-family:var(--mono);font-style:normal;font-size:14px;color:var(--quiet)}
+.suggest button{font-family:var(--mono);font-weight:600;font-size:14px;background:var(--tape);border:0;border-radius:0;box-shadow:none;padding:9px 16px;clip-path:polygon(0 0,100% 0,calc(100% - 7px) 50%,100% 100%,0 100%,7px 50%)}
+.suggest button:nth-child(odd){transform:rotate(-1deg)}
+.suggest button:nth-child(even){transform:rotate(.8deg)}
+.suggest button:hover{background:var(--marigold-wash);border:0;box-shadow:none}
+form.ask textarea{border:2px solid var(--ink);border-radius:3px;background:var(--tape);font-size:18px}
+form.ask button{min-height:52px}
+.draft{background:var(--tape);border:1px solid #e3d8c4;border-top:4px solid var(--seal);border-radius:0;padding:22px 24px;box-shadow:var(--soft);background-image:repeating-linear-gradient(transparent,transparent 31px,var(--river-wash) 31px,var(--river-wash) 32px)}
+.draft b.k{font-family:var(--display);font-weight:400;font-size:22px;color:var(--ink);text-transform:none}
+.draft dl.summary{font-size:17px;line-height:32px;gap:0 16px}
+.draft dl.summary dt{font-family:var(--mono);font-weight:600;font-size:14px;color:var(--seal);text-transform:lowercase}
+.draft textarea,.draft input{border:2px solid var(--ink);border-radius:3px}
+.standing{font-size:15px}
+.hero{text-align:left;padding:8px 2px 14px}
+.hero h1{text-transform:lowercase;font-size:38px}
+.promise{text-align:left}
+body.home .msg.a:first-of-type .txt,.hero+.msg.a .txt{font-family:var(--display);font-size:30px;line-height:1.25;background:none;border:0;box-shadow:none;padding:6px 2px;max-width:22ch}
+
+@media (max-width:700px){
+  h1{font-size:36px}h2{font-size:26px}
+  main{padding:24px 16px 72px}
+  .hero+.msg.a .txt{font-size:25px}
+}
+@media (min-width:900px){
+  body,body.home{grid-template-columns:300px minmax(0,1fr)}
+  .side{border-right:1px solid var(--rule);background:var(--desk)}
+  main{margin:0 auto;box-shadow:0 0 0 1px #e3d8c4}
+  body.home main{box-shadow:none;max-width:860px}
+}

@@ -27,6 +27,30 @@ blurb: Commons Knowy works for the Civic Commons, not any one person. It answers
 
 license_line: Each item keeps its own license
 
+# The look: the Relational Tech Project's paper, ink, river and seal, with its typefaces.
+# The rest of the styling is in brand/theme.css.
+theme:
+  colors:
+    paper: "#f6f1e6"
+    card: "#fffdf7"
+    ink: "#1e1c19"
+    quiet: "#504a41"
+    rule: "#c9b99e"
+    amber: "#f0b232"
+    amber-soft: "#fbebc4"
+    amber-ink: "#b23a24"
+    sun: "#f0b232"
+    sky: "#1d5f6b"
+    sky-soft: "#d9e8e6"
+    sky-ink: "#1d5f6b"
+    sand: "#ece3d2"
+    brown: "#c9b99e"
+    grass: "#45652a"
+  fonts:
+    display: Young Serif
+    body: Atkinson Hyperlegible Next
+    href: https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Young+Serif&display=swap
+
 search_about: The library holds recipes (how-tos with steps), stories (what someone did and what happened), tools (things people built), prompts (starting points for building), references (outside toolkits and research), frameworks and methodology (the ideas behind the practice). Each record starts with its Credit, License, and a Card link.
 
 # What a person can send in through the chat, besides a contribution.
