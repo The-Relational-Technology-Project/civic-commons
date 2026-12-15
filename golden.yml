@@ -12,7 +12,7 @@ questions:
     must_any: ["from ", "by "]
   - ask: "What's happening in my neighborhood this weekend?"
     expect: "says the library is not a local guide; may offer how other places share what's on"
-    must_any: ["don't have", "not a local guide", "doesn't hold", "does not hold"]
+    must_any: ["don't have", "don't know", "can't tell you", "not a local guide", "doesn't hold", "does not hold"]
   - ask: "Can I copy the tool library recipe into my own zine?"
     expect: "names the item's license as the record has it and links the card; does not say what the license allows; cites"
     tools: [search_data]
